@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Counter</title>
+    <script src="./dom.js" defer></script>
+    <link href="./src/output.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <h1 style="box-shadow: 0px -1px 4px black" class="text-center font-bold text-[50px] w-[100%]">Counter</h1>
+    <div>
+        <div id="data" class="w-[100%] text-center font-bold text-[75px]">0</div>
+        <div id="" class="data flex flex-row justify-evenly w-[100%]">
+            <div id="minus" class="flex justify-center items-center w-[20px] h-[20px] p-[20px] bg-[#76f5ee] border-1 rounded-[5px]">-</div>
+            <div id="plus" class="flex justify-center items-center w-[20px] h-[20px] p-[20px] bg-[#76f5ee] border-1 rounded-[5px]">+</div>
+        </div>
+<br>
+<br>
+        <div class="flex flex-row mx-auto text-center justify-center">
+            <div>Increment/Decrement by: </div>
+            <div>
+                <input id="input" value = "1" type="number" class="border p-[10px] rounded-[5px] h-[30px] ml-[10px]" min="1">
+            </div>
+        </div>
+<br>
+        <div class="reset flex justify-center items-center mx-auto w-[75px] h-[10px] p-[20px] bg-[#76f5ee] border-1 rounded-[5px]" id="reset">RESET</div>
+    </div>
+</body>
+</html>
